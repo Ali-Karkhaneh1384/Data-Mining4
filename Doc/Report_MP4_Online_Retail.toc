@@ -1,0 +1,27 @@
+\contentsline {section}{\numberline {\lr {1}}معرفی داده و پیش‌پردازش}{\lr {2}}{section.1}%
+\contentsline {subsection}{\numberline {\lr {1.1}}مراحل پاک‌سازی و ساخت سبد باینری}{\lr {2}}{subsection.1.1}%
+\contentsline {section}{\numberline {\lr {2}}گام اول: آماده‌سازی سبدها و استخراج اقلام پرتکرار}{\lr {3}}{section.2}%
+\contentsline {subsection}{\numberline {\lr {2.1}}پرسش \textnormal {\lr {1}}: پاک‌سازی، شمارش فاکتورها و کالاها و پیچیدگی روش جست‌وجوی فراگیر}{\lr {3}}{subsection.2.1}%
+\contentsline {subsection}{\numberline {\lr {2.2}}پرسش \textnormal {\lr {2}}: مقایسهٔ الگوریتم‌های آپریوری و اف‌پی گروث}{\lr {3}}{subsection.2.2}%
+\contentsline {subsection}{\numberline {\lr {2.3}}پرسش \textnormal {\lr {3}}: نمایش عمودی و الگوریتم اکلات}{\lr {4}}{subsection.2.3}%
+\contentsline {section}{\numberline {\lr {3}}گام دوم: فشرده‌سازی الگوها و چالش کالاهای کم‌تکرار}{\lr {5}}{section.3}%
+\contentsline {subsection}{\numberline {\lr {3.1}}پرسش \textnormal {\lr {1}}: درصد مجموعه‌های بسته و بیشینه}{\lr {5}}{subsection.3.1}%
+\contentsline {subsection}{\numberline {\lr {3.2}}پرسش \textnormal {\lr {2}}: توزیع پشتیبان، قیمت کالاها و حداقل پشتیبان چندگانه}{\lr {6}}{subsection.3.2}%
+\contentsline {section}{\numberline {\lr {4}}گام سوم: کالبدشکافی معیارهای جذابیت قوانین}{\lr {7}}{section.4}%
+\contentsline {subsection}{\numberline {\lr {4.1}}پرسش \textnormal {\lr {1}}: قانون با اطمینان بالا و لیفت نزدیک یک}{\lr {7}}{subsection.4.1}%
+\contentsline {subsection}{\numberline {\lr {4.2}}پرسش \textnormal {\lr {2}}: جدول توافقی و معیارهای جاکارد، لیفت و کسینوس}{\lr {7}}{subsection.4.2}%
+\contentsline {subsection}{\numberline {\lr {4.3}}پرسش \textnormal {\lr {3}}: نمودار پشتیبان در برابر جاکارد}{\lr {8}}{subsection.4.3}%
+\contentsline {section}{\numberline {\lr {5}}گام چهارم: ویژگی‌های دسته‌ای، پیوسته و سلسله‌مراتبی کالاها}{\lr {9}}{section.5}%
+\contentsline {subsection}{\numberline {\lr {5.1}}پرسش \textnormal {\lr {1}}: ویژگی کشور و استخراج قوانین جغرافیایی}{\lr {9}}{subsection.5.1}%
+\contentsline {subsection}{\numberline {\lr {5.2}}پرسش \textnormal {\lr {2}}: محاسبه و گسسته‌سازی مبلغ سبد خرید}{\lr {11}}{subsection.5.2}%
+\contentsline {subsection}{\numberline {\lr {5.3}}پرسش \textnormal {\lr {3}}: ساخت خانوادهٔ محصول و مقایسهٔ قوانین}{\lr {12}}{subsection.5.3}%
+\contentsline {section}{\numberline {\lr {6}}گام پنجم: کاوش الگوهای ترتیبی در طول زمان}{\lr {13}}{section.6}%
+\contentsline {subsection}{\numberline {\lr {6.1}}پرسش \textnormal {\lr {1}}: ساخت تاریخچهٔ خرید و درصد مشتریان تکراری}{\lr {13}}{subsection.6.1}%
+\contentsline {subsection}{\numberline {\lr {6.2}}پرسش \textnormal {\lr {2}}: خرید همزمان و خرید ترتیبی پنج جفت کالا}{\lr {13}}{subsection.6.2}%
+\contentsline {subsection}{\numberline {\lr {6.3}}پرسش \textnormal {\lr {3}}: اعمال محدودیت حداکثر \textnormal {\lr {30}} روز}{\lr {14}}{subsection.6.3}%
+\contentsline {subsection}{\numberline {\lr {6.4}}پرسش \textnormal {\lr {4}}: اثر قید زمانی بر خاصیت زیردنباله‌ای}{\lr {15}}{subsection.6.4}%
+\contentsline {section}{\numberline {\lr {7}}گام ششم: مدل‌سازی گرافی هم‌رخدادی کالاها}{\lr {15}}{section.7}%
+\contentsline {subsection}{\numberline {\lr {7.1}}پرسش \textnormal {\lr {1}}: ساخت گراف \textnormal {\lr {30}} کالای پرتکرار}{\lr {15}}{subsection.7.1}%
+\contentsline {subsection}{\numberline {\lr {7.2}}پرسش \textnormal {\lr {2}}: آیا مثلث، هم‌خریدی سه کالا را تضمین می‌کند؟}{\lr {16}}{subsection.7.2}%
+\contentsline {subsection}{\numberline {\lr {7.3}}پرسش \textnormal {\lr {3}}: کد متعارف برای مقایسهٔ زیرگراف‌های چهاررأسی}{\lr {17}}{subsection.7.3}%
+\contentsline {section}{\numberline {\lr {8}}جمع‌بندی}{\lr {17}}{section.8}%
